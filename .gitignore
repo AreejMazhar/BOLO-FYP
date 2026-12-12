@@ -1,0 +1,39 @@
+# secrets & credentials
+secrets/
+*.env
+.env
+!.env.example
+**/serviceAccount*.json
+**/*-firebase-adminsdk-*.json
+mobile/android/app/google-services.json
+mobile/android/key.properties
+*.jks
+*.keystore
+
+# real child data never goes to git
+dataset/real_child_speech/audio/**
+!dataset/real_child_speech/audio/.gitkeep
+dataset/real_child_speech/metadata.csv
+dataset/adult_reference/audio/**
+!dataset/adult_reference/audio/.gitkeep
+dataset/processed/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+backend/tmp_uploads/
+
+# flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/key.properties
+mobile/android/app/google-services.json
+*.jks
+*.keystore

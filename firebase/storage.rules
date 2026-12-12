@@ -1,0 +1,19 @@
+rules_version = '2';
+
+// Child recordings are retained ONLY when the backend has verified guardian consent and
+// AUDIO_RETENTION_ENABLED=true. The backend writes with the Admin SDK (bypasses rules).
+// Parents may read and delete their own children's retained recordings; clients never upload.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /retained_audio/{parentUid}/{childId}/{file} {
+      allow read, delete: if request.auth != null && request.auth.uid == parentUid;
+      allow write: if false;
+    }
+    // Reference pronunciations / pictures, uploaded by the project team via console or Admin SDK.
+    match /content/{path=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+    match /{path=**} { allow read, write: if false; }
+  }
+}

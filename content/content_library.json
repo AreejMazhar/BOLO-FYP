@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "_note": "Single source of truth for Bolo content. Media URLs are null until real assets are added. Do not add fabricated audio.",
+  "categories": [
+    {
+      "categoryId": "urdu_alphabets",
+      "englishName": "Urdu Alphabets",
+      "urduName": "اردو حروف تہجی",
+      "isActive": false,
+      "sortOrder": 1
+    },
+    {
+      "categoryId": "numbers",
+      "englishName": "Numbers",
+      "urduName": "گنتی",
+      "isActive": false,
+      "sortOrder": 2
+    },
+    {
+      "categoryId": "everyday_things",
+      "englishName": "Everyday Things",
+      "urduName": "روزمرہ کی چیزیں",
+      "isActive": true,
+      "sortOrder": 3
+    },
+    {
+      "categoryId": "food_drinks",
+      "englishName": "Food and Drinks",
+      "urduName": "کھانے پینے کی چیزیں",
+      "isActive": true,
+      "sortOrder": 4
+    },
+    {
+      "categoryId": "animals_nature",
+      "englishName": "Animals and Nature",
+      "urduName": "جانور اور فطرت",
+      "isActive": true,
+      "sortOrder": 5
+    },
+    {
+      "categoryId": "body_parts",
+      "englishName": "Body Parts",
+      "urduName": "جسم کے حصے",
+      "isActive": false,
+      "sortOrder": 6
+    },
+    {
+      "categoryId": "cultural_occasions",
+      "englishName": "Cultural and Religious Occasions",
+      "urduName": "ثقافتی اور مذہبی مواقع",
+      "isActive": false,
+      "sortOrder": 7
+    },
+    {
+      "categoryId": "everyday_phrases",
+      "englishName": "Everyday Words and Phrases",
+      "urduName": "روزمرہ کے الفاظ اور جملے",
+      "isActive": false,
+      "sortOrder": 8
+    },
+    {
+      "categoryId": "colours",
+      "englishName": "Colours",
+      "urduName": "رنگ",
+      "isActive": true,
+      "sortOrder": 9
+    }
+  ],
+  "targets": [
+    {
+      "targetId": "obj_01",
+      "categoryId": "everyday_things",
+      "englishWord": "Ball",
+      "urduWord": "گیند",
+      "romanUrdu": "Gaind",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "obj_02",
+      "categoryId": "everyday_things",
+      "englishWord": "Cup",
+      "urduWord": "کپ",
+      "romanUrdu": "Cup",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "obj_03",
+      "categoryId": "everyday_things",
+      "englishWord": "Book",
+      "urduWord": "کتاب",
+      "romanUrdu": "Kitaab",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "obj_04",
+      "categoryId": "everyday_things",
+      "englishWord": "Spoon",
+      "urduWord": "چمچ",
+      "romanUrdu": "Chamach",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "obj_05",
+      "categoryId": "everyday_things",
+      "englishWord": "Chair",
+      "urduWord": "کرسی",
+      "romanUrdu": "Kursi",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "ani_01",
+      "categoryId": "animals_nature",
+      "englishWord": "Cat",
+      "urduWord": "بلی",
+      "romanUrdu": "Billi",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "ani_02",
+      "categoryId": "animals_nature",
+      "englishWord": "Dog",
+      "urduWord": "کتا",
+      "romanUrdu": "Kutta",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "ani_03",
+      "categoryId": "animals_nature",
+      "englishWord": "Bird",
+      "urduWord": "پرندہ",
+      "romanUrdu": "Parinda",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "ani_04",
+      "categoryId": "animals_nature",
+      "englishWord": "Cow",
+      "urduWord": "گائے",
+      "romanUrdu": "Gaaye",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "ani_05",
+      "categoryId": "animals_nature",
+      "englishWord": "Fish",
+      "urduWord": "مچھلی",
+      "romanUrdu": "Machhli",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "food_01",
+      "categoryId": "food_drinks",
+      "englishWord": "Water",
+      "urduWord": "پانی",
+      "romanUrdu": "Paani",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "food_02",
+      "categoryId": "food_drinks",
+      "englishWord": "Milk",
+      "urduWord": "دودھ",
+      "romanUrdu": "Doodh",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "food_03",
+      "categoryId": "food_drinks",
+      "englishWord": "Apple",
+      "urduWord": "سیب",
+      "romanUrdu": "Saib",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "food_04",
+      "categoryId": "food_drinks",
+      "englishWord": "Banana",
+      "urduWord": "کیلا",
+      "romanUrdu": "Kela",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": true,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "food_05",
+      "categoryId": "food_drinks",
+      "englishWord": "Rice",
+      "urduWord": "چاول",
+      "romanUrdu": "Chawal",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing",
+        "basket"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": false
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "col_01",
+      "categoryId": "colours",
+      "englishWord": "Red",
+      "urduWord": "لال",
+      "romanUrdu": "Laal",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": true
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "col_02",
+      "categoryId": "colours",
+      "englishWord": "Blue",
+      "urduWord": "نیلا",
+      "romanUrdu": "Neela",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": true
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "col_03",
+      "categoryId": "colours",
+      "englishWord": "Green",
+      "urduWord": "سبز",
+      "romanUrdu": "Sabz",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing"
+      ],
+      "difficultyLevel": 2,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": true
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "col_04",
+      "categoryId": "colours",
+      "englishWord": "Yellow",
+      "urduWord": "پیلا",
+      "romanUrdu": "Peela",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": true
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "targetId": "col_05",
+      "categoryId": "colours",
+      "englishWord": "Black",
+      "urduWord": "کالا",
+      "romanUrdu": "Kaala",
+      "displayImage": null,
+      "referenceAudioUrl": null,
+      "alternativeAudioUrls": [],
+      "supportedActivityTypes": [
+        "guided_speech",
+        "picture_naming",
+        "listen_then_say",
+        "listening",
+        "memory",
+        "sequencing"
+      ],
+      "difficultyLevel": 1,
+      "instructionMetadata": {
+        "countable": false,
+        "isColour": true
+      },
+      "isActive": true,
+      "contentStatus": "awaiting_assets",
+      "createdAt": "2026-12-11T00:00:00Z",
+      "updatedAt": "2026-12-11T00:00:00Z"
+    }
+  ],
+  "instructionVocabulary": [
+    {
+      "key": "give",
+      "englishWord": "Give",
+      "urduWord": "دو"
+    },
+    {
+      "key": "take",
+      "englishWord": "Take / Pick up",
+      "urduWord": "اٹھاؤ"
+    },
+    {
+      "key": "open",
+      "englishWord": "Open",
+      "urduWord": "کھولو"
+    },
+    {
+      "key": "put",
+      "englishWord": "Put",
+      "urduWord": "رکھو"
+    },
+    {
+      "key": "two",
+      "englishWord": "Two",
+      "urduWord": "دو"
+    },
+    {
+      "key": "three",
+      "englishWord": "Three",
+      "urduWord": "تین"
+    }
+  ]
+}

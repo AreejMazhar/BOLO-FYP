@@ -1,0 +1,6 @@
+# Speech recognition models (large). Install on the inference host:
+#   pip install -r requirements-ml.txt
+# CPU-only torch keeps the image smaller:  --extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
+sentencepiece>=0.2

@@ -1,0 +1,22 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        INSTALL_ML: "true"   # set to "false" for a light image without torch/transformers
+    env_file: backend/.env
+    environment:
+      CONTENT_LIBRARY_PATH: /srv/bolo/content/content_library.json
+      DATASET_ROOT: /srv/bolo/dataset
+    ports: ["8000:8000"]
+    volumes:
+      - ./secrets:/srv/secrets:ro      # put the Firebase service-account JSON here (git-ignored)
+      - hf-cache:/srv/hf               # model weights cache
+      - ./dataset:/srv/bolo/dataset
+    deploy:
+      resources:
+        limits:
+          memory: 4g
+volumes:
+  hf-cache:
